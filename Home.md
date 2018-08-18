@@ -1,7 +1,7 @@
 
 ## Integrantes
 * Julie Sarmiento <ja.sarmiento@uniandes.edu.co>
-* Juan David Guzmán
+* Juan David Guzmán S. <jd.guzman10@uniandes.edu.co>
 
 ## Aplicaciones
 Las aplicaciones seleccionadas para la elaboración de este proyecto son:
