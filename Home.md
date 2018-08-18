@@ -3,7 +3,7 @@
 * Julie Sarmiento <ja.sarmiento@uniandes.edu.co>
 * Juan David Guzmán
 
-## Proyectos
+## Aplicaciones
 Las aplicaciones seleccionadas para la elaboración de este proyecto son:
 
 Aplicación | Tipo | Repositorio
