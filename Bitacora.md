@@ -28,3 +28,26 @@
     <td>Pruebas exploratorias de la aplicación móvil Chiper</td>
   </tr>
 </table>
+
+## Semana 3
+<table>
+  <tr>
+    <th>Fecha</th>
+    <th>Actividad</th>
+  </tr>
+  <tr>
+    <td>19 Agosto</td>
+    <td rowspan="2">Capacitación tema E2E</td>
+  </tr>
+  <tr>
+    <td>20 Agosto</td>
+  </tr>
+  <tr>
+    <td>22 Agosto</td>
+    <td>Base inicial de la implementación de E2E</td>
+  </tr>
+  <tr>
+    <td>23 Agosto</td>
+    <td>Se crea presentación con el reporte de los avances del proyecto</td>
+  </tr>
+</table>
