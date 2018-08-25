@@ -5,14 +5,14 @@
     <th>Actividad</th>
   </tr>
   <tr>
-    <td rowspan="2">11 Febrero</td>
+    <td rowspan="2">11_Febrero</td>
     <td>Creación del repositorio</td>
   </tr>
   <tr>
     <td>Se definen las aplicaciones con las que se trabajaran en el transcurso del proyecto</td>
   </tr>
   <tr>
-    <td rowspan="5">18 Agosto</td>
+    <td rowspan="5">18_Agosto</td>
     <td>Base inicial de la estrategia de pruebas</td>
   </tr>
   <tr>
@@ -36,18 +36,29 @@
     <th>Actividad</th>
   </tr>
   <tr>
-    <td>19 Agosto</td>
+    <td>19_Agosto</td>
     <td rowspan="2">Capacitación de cada recurso, tema: E2E. Se decidió utilizar Cypress como herramienta sobre la cuál se trabajará E2E debido a su performance en ejecución, no utiliza Selenium, es un proyecto robusto y escrito en javascript, perfecto para la web.</td>
   </tr>
   <tr>
-    <td>20 Agosto</td>
+    <td>20_Agosto</td>
   </tr>
   <tr>
-    <td>22 Agosto</td>
+    <td>22_Agosto</td>
     <td>Base inicial de la implementación de E2E. Se decide hacer un paquete en NPM, y que se trabaje con consola.</td>
   </tr>
   <tr>
-    <td>23 Agosto</td>
-    <td>Se crea presentación con el reporte de los avances del proyecto.</td>
+    <td>23_Agosto</td>
+    <td>
+       Se crea presentación con el reporte de los avances del proyecto. En el siguiente link se podra ver la presentacion 
+       realizada https://www.youtube.com/watch?v=gFlefBM10NM&feature=youtu.be
+    </td>
+  </tr>
+  <tr>
+    <td>24_Agosto</td>
+    <td>
+       A partir de la capacitación sobre las pruebas E2E se diseña diagrama explicando el ciclo de vida de esta prueba con 
+       el fin de entenderla y así inicial la implementacion en la aplicación
+       [[images/ArquitesturaE2E.PNG]]
+     </td>
   </tr>
 </table>
