@@ -37,17 +37,17 @@
   </tr>
   <tr>
     <td>19 Agosto</td>
-    <td rowspan="2">Capacitación tema E2E</td>
+    <td rowspan="2">Capacitación de cada recurso, tema: E2E. Se decidió utilizar Cypress como herramienta sobre la cuál se trabajará E2E.</td>
   </tr>
   <tr>
     <td>20 Agosto</td>
   </tr>
   <tr>
     <td>22 Agosto</td>
-    <td>Base inicial de la implementación de E2E</td>
+    <td>Base inicial de la implementación de E2E. Se decide hacer un paquete en NPM, y que se trabaje con consola.</td>
   </tr>
   <tr>
     <td>23 Agosto</td>
-    <td>Se crea presentación con el reporte de los avances del proyecto</td>
+    <td>Se crea presentación con el reporte de los avances del proyecto.</td>
   </tr>
 </table>
