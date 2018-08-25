@@ -58,11 +58,24 @@
     </td>
   </tr>
   <tr>
-    <td>24_Agosto</td>
+    <td rowspan="2">24_Agosto</td>
     <td>
        A partir de la capacitación sobre las pruebas E2E se diseña diagrama explicando el ciclo de vida de esta prueba con 
        el fin de entenderla y así inicial la implementacion en la aplicación
        [[images/ArquitesturaE2E.PNG]]
+     </td>
+  </tr>
+  <tr>
+    <td>
+       Con base al plan realizado para la implementacion de las pruebas E2E se realiza el siguiente avance sobre la 
+       aplicacion
+       Como se puede apreciar se esta ejecutando el comando jjss con la informacion necesaria para la prueba, como es solo 
+       la parte inicial aun no se tiene la parametrizacion necesaria para ejecutar un proyecto en especifico por lo que 
+       las pruebas las realiza de acuerdo a los casos de pruebas existentes en la carpeta integration
+       [[images/Avance1.PNG]]
+       Para e caso de mostrar el avance el proyecto se ejecutan dos pruebas donde se puede evidenciar el resultado 
+       generado
+       [[images/avance2.PNG]]
      </td>
   </tr>
 </table>
