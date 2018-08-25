@@ -44,7 +44,11 @@
   </tr>
   <tr>
     <td>22_Agosto</td>
-    <td>Base inicial de la implementación de E2E. Se decide hacer un paquete en NPM, y que se trabaje con consola.</td>
+    <td>
+        Base inicial de la implementación de E2E. Se decide hacer un paquete en NPM, y que se trabaje con consola. Para 
+        eso se define los siguiente:
+       [[images/texto.PNG]]
+    </td>
   </tr>
   <tr>
     <td>23_Agosto</td>
