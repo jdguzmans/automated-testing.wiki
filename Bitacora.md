@@ -37,7 +37,7 @@
   </tr>
   <tr>
     <td>19 Agosto</td>
-    <td rowspan="2">Capacitación de cada recurso, tema: E2E. Se decidió utilizar Cypress como herramienta sobre la cuál se trabajará E2E.</td>
+    <td rowspan="2">Capacitación de cada recurso, tema: E2E. Se decidió utilizar Cypress como herramienta sobre la cuál se trabajará E2E debido a su performance en ejecución, no utiliza Selenium, es un proyecto robusto y escrito en javascript, perfecto para la web.</td>
   </tr>
   <tr>
     <td>20 Agosto</td>
