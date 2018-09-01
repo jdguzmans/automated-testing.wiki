@@ -79,3 +79,36 @@
      </td>
   </tr>
 </table>
+
+## Semana 4
+<table>
+  <tr>
+    <th>Fecha</th>
+    <th>Actividad</th>
+  </tr>
+  <tr>
+    <td>28_Agosto</td>
+    <td rowspan="2">Capacitación de cada recurso, tema: Lighthouse y Headless Testing. Con el estudio de este tema nos permite tener una visual diferente en la ejecucion de las pruebas con el fin de disminuir los recursos del sistema al usar algun framework de pruebas E2E para el desarrollo de nuestra aplicacion</td>
+  </tr>
+  <tr>
+    <td>29_Agosto</td>
+  </tr>
+  <tr>
+    <td rowspan="2">31_Agosto</td>
+    <td>Teniendo en cuenta los temas vistos en la capacitacion se propone colocar las siguientes funcionalidades dentro de la aplicacion:
+        <ul>
+            <li type= disc>Se genera un menu en el cual el usuario tiene la posibilidad de selecionar dos opciones</li>
+            <ul>
+                <li>Headed end to end tests, el cual permite ejecutar las pruebas haciendo uso del navegador. </li>
+                <li>Headless end to end tests, permite realizar las pruebas sin hacer uso del navegador</li>
+            </ul>
+            <li type= disc>Para el caso de las pruebas Headed end to end tests se tendra la posibilidad de seleccionar el navegador en el cual se quieren realizar las pruebas</li>
+            <li type= disc>Finalizada la ejecucion de las pruebas se generara el reporte correspondiente a la prueba realizada</li>
+<li type= disc>Para el caso de las pruebas Headless end to end tests a parte del reporte que se genera por la terminal se crea un video en el cual se puede visualizar todo el proceso de pruebas realizados facilitando al usuario que utilice la aplicacion tener mas clara la posible causa de los errores cuando se presenten</li>
+        </ul>
+</td>
+  </tr>
+  <tr>
+    <td>Se genera el reporte explicando de manera un poco mas detallada los temas relacionados a la aplicación junto con los temas solicitados para este primer sprint</td>
+  </tr>
+</table>
