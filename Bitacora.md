@@ -1,6 +1,6 @@
 ## Contenido
 * [Sprint 1](https://github.com/jdguzmans/automated-testing/wiki/Sprint-1)
-* Sprint 2
+* [Sprint 2](https://github.com/jdguzmans/automated-testing/wiki/Spring-2)
 * Sprint 3
 * Sprint 4
 * Sprint 5
