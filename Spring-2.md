@@ -24,4 +24,11 @@
 Durante la implementación de esta funcionalidad logramos evidenciar que es un poco compleja ya que para hacer uso de esta es necesario que este corriendo Selenium
 </td>
   </tr>
+  <tr>
+    <td>08_Septiembre</td>
+    <td>
+        Se actualiza la arquitectura teniendo en cuenta el proceso realizado en las pruebas random
+        <a href='https://github.com/jdguzmans/automated-testing/wiki/2.-Arquitectura-del-proyecto#sistema-random-testing'>Ver diagrama</a>
+    </td>
+  </tr>
 </table>
