@@ -31,4 +31,13 @@ Durante la implementación de esta funcionalidad logramos evidenciar que es un p
         <a href='https://github.com/jdguzmans/automated-testing/wiki/2.-Arquitectura-del-proyecto#sistema-random-testing'>Ver diagrama</a>
     </td>
   </tr>
+<tr>
+    <td>14_Septiembre</td>
+    <td>
+        Para esta semana se trabajo en el diseño de la aplicación, con el fin de que sea mas amigable para el usuario el prototipo generado fue el siguiente:
+<a href='https://github.com/jdguzmans/automated-testing/wiki/3.-Prototipo-Aplicacion'>Propuesta Prototipo</a>
+
+Se decidido realizar este cambio, ya que como se venía trabajando en el sprint 1 sería un tipo de herramienta un poco más compleja de manejar para un usuario final y con esta lo que queremos es mejorar la experiencia en la realización de las pruebas haciendo la ver más fácil de implementar por medio de nuestra aplicación. 
+    </td>
+  </tr>
 </table>
