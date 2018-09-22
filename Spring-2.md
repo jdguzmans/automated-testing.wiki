@@ -31,6 +31,14 @@ Durante la implementación de esta funcionalidad logramos evidenciar que es un p
         <a href='https://github.com/jdguzmans/automated-testing/wiki/2.-Arquitectura-del-proyecto#sistema-random-testing'>Ver diagrama</a>
     </td>
   </tr>
+  </table>
+
+## Semana 6
+  <table>
+<tr>
+    <th>Fecha</th>
+    <th>Actividad</th>
+  </tr>
 <tr>
     <td>14_Septiembre</td>
     <td>
@@ -39,6 +47,14 @@ Durante la implementación de esta funcionalidad logramos evidenciar que es un p
 
 Se decidido realizar este cambio, ya que como se venía trabajando en el sprint 1 sería un tipo de herramienta un poco más compleja de manejar para un usuario final y con esta lo que queremos es mejorar la experiencia en la realización de las pruebas haciendo la ver más fácil de implementar por medio de nuestra aplicación. 
     </td>
+  </tr>
+</table>
+
+## Semana 7
+  <table>
+<tr>
+    <th>Fecha</th>
+    <th>Actividad</th>
   </tr>
 <tr>
     <td>15_Septiembre</td>
@@ -54,5 +70,9 @@ Se decidido realizar este cambio, ya que como se venía trabajando en el sprint 
   </tr>
 <tr>
     <td>16_Septiembre</td>
+  </tr>
+<tr>
+    <td>21_Septiembre</td>
+    <td>Se genera el reporte explicando de manera un poco mas detallada los temas relacionados a la aplicación en especial mostrando el cambio que se realizo sobre la aplicación para mejorar la experiencia del usuario final</td>
   </tr>
 </table>
