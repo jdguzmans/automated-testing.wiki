@@ -23,7 +23,23 @@
     <th>Actividad</th>
   </tr>
   <tr>
+    <td>04_Octubre</td>
+    <td>Se propuso la herramienta de regresión visual</td>
+  </tr>
+  <tr>
     <td>06_Octubre</td>
-    <td></td>
+    <td>Se implementó el backend de la herramienta de regresión visual</td>
+  </tr>
+</table>
+
+## Semana 10
+<table>
+  <tr>
+    <th>Fecha</th>
+    <th>Actividad</th>
+  </tr>
+  <tr>
+    <td>16_Octubre</td>
+    <td>Se terminó la herramienta de regresión visual.</td>
   </tr>
 </table>
